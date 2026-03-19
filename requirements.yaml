@@ -1,0 +1,21 @@
+name: dota2-stats-app
+channels:
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - fastapi
+      - uvicorn
+      - httpx
+      - pydantic
+      - python-dotenv
+      - redis
+      - black
+      - isort
+      - pytest
+      - pytest-asyncio
+
+
+      
